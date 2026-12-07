@@ -17,10 +17,10 @@ hero:
       link: /ch05-first-30-days
     - theme: alt
       text: 下载 PDF
-      link: /downloads/incomplete-weight-loss-guide.pdf
+      link: https://simonlin000.github.io/incomplete-weight-loss-guide/downloads/incomplete-weight-loss-guide.pdf
     - theme: alt
       text: 下载 EPUB
-      link: /downloads/incomplete-weight-loss-guide.epub
+      link: https://simonlin000.github.io/incomplete-weight-loss-guide/downloads/incomplete-weight-loss-guide.epub
 
 features:
   - title: 先看我的账
