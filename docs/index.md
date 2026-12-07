@@ -18,6 +18,9 @@ hero:
     - theme: alt
       text: 下载 PDF
       link: /downloads/incomplete-weight-loss-guide.pdf
+    - theme: alt
+      text: 下载 EPUB
+      link: /downloads/incomplete-weight-loss-guide.epub
 
 features:
   - title: 先看我的账

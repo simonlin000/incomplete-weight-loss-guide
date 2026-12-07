@@ -10,7 +10,9 @@
 
 **PDF 版**：https://simonlin000.github.io/incomplete-weight-loss-guide/downloads/incomplete-weight-loss-guide.pdf （103 页，A4，带封面和目录）
 
-**文字修订：2026-12-07。** 校订四处细节与排行图排版，源码、PDF 与公开站点同步更新。
+**EPUB 版**：https://simonlin000.github.io/incomplete-weight-loss-guide/downloads/incomplete-weight-loss-guide.epub （可重排，带封面、目录、表格与配图）
+
+**文字修订：2026-12-07。** 校订四处细节与排行图排版，源码、PDF 与公开站点同步更新。EPUB 于 2026-12-08 新增，与本次文字修订版内容一致。
 
 ## 这本书的规矩
 
