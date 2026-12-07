@@ -8,9 +8,9 @@
 
 **在线读**：https://simonlin000.github.io/incomplete-weight-loss-guide/
 
-**PDF 版**：https://simonlin000.github.io/incomplete-weight-loss-guide/downloads/incomplete-weight-loss-guide.pdf （本地修订版 106 页，A4，带封面和目录；公开下载版本以实际部署为准）
+**PDF 版**：https://simonlin000.github.io/incomplete-weight-loss-guide/downloads/incomplete-weight-loss-guide.pdf （103 页，A4，带封面和目录）
 
-**本地修订：2026-11-07。** 11 月 5 日事实修订后，本次重写 8.4 经期体重段落。 当前源码与本地生成的 PDF 同版，公开站点是否更新以部署结果为准。
+**文字修订：2026-12-07。** 校订四处细节与排行图排版，源码、PDF 与公开站点同步更新。
 
 ## 这本书的规矩
 

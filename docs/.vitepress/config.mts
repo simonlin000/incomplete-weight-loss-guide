@@ -5,7 +5,7 @@ export default defineConfig({
   base: process.env.DOCS_BASE || '/',
   lang: 'zh-CN',
   title: '不完全减肥指南',
-  description: '给普通人的减重方法：热量缺口、怎么吃、怎么练、卡住了怎么办。每条结论标证据等级，来源可核。',
+  description: '给普通人的减重方法：怎么算、怎么吃、怎么练、卡住了怎么办。来源分类与适用边界写明，文献可查。',
   cleanUrls: true,
   lastUpdated: true,
   head: [

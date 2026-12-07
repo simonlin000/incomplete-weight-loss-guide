@@ -263,7 +263,7 @@ def build() -> None:
       <dt>公众号</dt><dd>Simonlin的精神世界</dd>
       <dt>在线读</dt><dd>https://simonlin000.github.io/incomplete-weight-loss-guide/</dd>
       <dt>源代码</dt><dd>https://github.com/simonlin000/incomplete-weight-loss-guide</dd>
-      <dt>版本</dt><dd>2026 年 11 月 7 日 · 文字修订版</dd>
+      <dt>版本</dt><dd>2026 年 12 月 7 日 · 文字修订版</dd>
       <dt>许可</dt><dd>文字 CC BY-NC-SA 4.0　｜　代码 MIT</dd>
     </dl>
     <div class="rule"></div>
