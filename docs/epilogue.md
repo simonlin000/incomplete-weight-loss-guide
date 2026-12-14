@@ -39,4 +39,4 @@
 ---
 
 Simonlin
-公众号：Simonlin的精神世界
+微信公众号：**Simonlin的精神世界**（后续 128 斤维持期与日常免费 AI 配餐实录见公众号主页《不完全减肥指南》合集，后台回复“**指南**”可直取 PDF / EPUB 下载链接；亦可直接看[重做开源说明](https://mp.weixin.qq.com/s/APF4aFufBFa4HxaVvJ3trw)）

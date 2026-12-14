@@ -16,6 +16,9 @@ hero:
       text: 30 天起步计划
       link: /ch05-first-30-days
     - theme: alt
+      text: 用 AI 配三餐
+      link: /ai-helper
+    - theme: alt
       text: 下载 PDF
       link: https://simonlin000.github.io/incomplete-weight-loss-guide/downloads/incomplete-weight-loss-guide.pdf
     - theme: alt
@@ -31,13 +34,17 @@ features:
     details: 正文只留编号，完整条目在附录 E。哪一条你觉得不对，就去提 issue，我改。
 ---
 
-**文字修订：2026-12-07。**
+**文字修订：2026-12-07。网页版增补：2026-12-14**（补充 118 天减至 64.00 公斤 / 128 斤后续记录，新增[用免费 AI 配三餐](/ai-helper)实操页；103 页 PDF 与 EPUB 保持 2026-12-07 校订版一致）。
 
 ## 关于作者
 
-**Simonlin**，公众号「**Simonlin的精神世界**」的作者。
+**Simonlin**，微信公众号「**Simonlin的精神世界**」的作者。
 
-这本书最早是公众号上那篇长文，写完之后被问的问题比文章还多，才扩成现在这个能一章一章查的样子。
+这本书最早是公众号上那篇五万多阅读的长文，写完之后被问的问题比文章还多，才扩成现在这个能一章一章查的样子。日常怎么拿手机免费 AI 记三餐、避开油条油饼这类热量刺客、还有后续维持期的记录，我会持续更新在公众号的《**不完全减肥指南**》合集里（微信搜「**Simonlin的精神世界**」，关注后发消息回复“**指南**”可随时取最新下载链接）：
+
+- [免费网页版+103页PDF，我把5万多阅读的《不完全减肥指南》重做开源了！](https://mp.weixin.qq.com/s/APF4aFufBFa4HxaVvJ3trw)
+- [普通人的减肥日记 01｜减肥睡不好？先别怪皮质醇！](https://mp.weixin.qq.com/s/ms87FfD9p4mLBSrsTiAHDA)
+- [自由的人不会太胖](https://mp.weixin.qq.com/s/upgt0b3XogOREEolHqP5Ng)
 
 我自己不是医生，也不是营养师。这本书里能给出处的地方，来源都在附 E，你去核；给不出处的，我写明了那是我自己的判断或经历——包括我失败过的那一次。
 
